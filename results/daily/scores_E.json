@@ -1,0 +1,200 @@
+{
+ "midday": {
+  "E1": {
+   "R_truth_SM": {
+    "MY-LHP": 0.05,
+    "US-MMS": 20.49,
+    "GF-Guy": 0.03,
+    "FR-Pue": 13.33,
+    "FI-Hyy": 9.27
+   },
+   "passed": false
+  },
+  "E2": {
+   "rho_raw": 0.846,
+   "rho_anom": 0.95,
+   "passed": true
+  },
+  "E3": {
+   "N_sig": {
+    "MY-LHP": [
+     -0.02,
+     false,
+     0.05
+    ],
+    "US-MMS": [
+     1.72,
+     true,
+     14.07
+    ],
+    "GF-Guy": [
+     0.26,
+     false,
+     0.01
+    ],
+    "FR-Pue": [
+     1.43,
+     true,
+     5.26
+    ],
+    "FI-Hyy": [
+     0.44,
+     false,
+     12.84
+    ]
+   },
+   "n_sig": 2,
+   "passed": false,
+   "false_pos_truth_lt1pct": []
+  },
+  "E4": {
+   "n_cases": 12,
+   "frac_vpd_smaller": 0.167,
+   "passed": false
+  },
+  "P1": {
+   "rho_tau": 0.695,
+   "rho_tstar": 0.712,
+   "gain": 0.017,
+   "passed": false
+  },
+  "P2": {
+   "N_surrogate_sig": {
+    "MY-LHP": true,
+    "US-MMS": true,
+    "GF-Guy": false,
+    "FR-Pue": true,
+    "FI-Hyy": false
+   },
+   "n_not_sig": 2,
+   "passed": false
+  },
+  "P3": {
+   "frac_prewhite_SM_below_1pct": 0.867,
+   "passed": true,
+   "strong_arms": {
+    "MY-LHP/S": [
+     13.05,
+     1.24
+    ],
+    "US-MMS/R": [
+     3.61,
+     -0.1
+    ],
+    "US-MMS/G": [
+     5.64,
+     -0.09
+    ],
+    "GF-Guy/S": [
+     5.27,
+     -1.35
+    ]
+   }
+  },
+  "P4": {
+   "n": 15,
+   "correct_raw": 13,
+   "correct_star": 13,
+   "passed": false
+  }
+ },
+ "daily": {
+  "E1": {
+   "R_truth_SM": {
+    "MY-LHP": 0.05,
+    "US-MMS": 20.49,
+    "GF-Guy": 0.03,
+    "FR-Pue": 13.33,
+    "FI-Hyy": 9.27
+   },
+   "passed": false
+  },
+  "E2": {
+   "rho_raw": 0.779,
+   "rho_anom": 0.95,
+   "passed": true
+  },
+  "E3": {
+   "N_sig": {
+    "MY-LHP": [
+     -0.04,
+     false,
+     0.05
+    ],
+    "US-MMS": [
+     1.34,
+     true,
+     14.07
+    ],
+    "GF-Guy": [
+     0.42,
+     false,
+     0.01
+    ],
+    "FR-Pue": [
+     1.05,
+     true,
+     5.26
+    ],
+    "FI-Hyy": [
+     0.33,
+     false,
+     12.84
+    ]
+   },
+   "n_sig": 2,
+   "passed": false,
+   "false_pos_truth_lt1pct": []
+  },
+  "E4": {
+   "n_cases": 12,
+   "frac_vpd_smaller": 0.083,
+   "passed": false
+  },
+  "P1": {
+   "rho_tau": 0.755,
+   "rho_tstar": 0.73,
+   "gain": -0.024,
+   "passed": false
+  },
+  "P2": {
+   "N_surrogate_sig": {
+    "MY-LHP": false,
+    "US-MMS": true,
+    "GF-Guy": false,
+    "FR-Pue": true,
+    "FI-Hyy": false
+   },
+   "n_not_sig": 3,
+   "passed": true
+  },
+  "P3": {
+   "frac_prewhite_SM_below_1pct": 0.933,
+   "passed": true,
+   "strong_arms": {
+    "MY-LHP/S": [
+     14.82,
+     0.79
+    ],
+    "US-MMS/R": [
+     3.17,
+     -0.08
+    ],
+    "US-MMS/G": [
+     5.32,
+     -0.09
+    ],
+    "GF-Guy/S": [
+     6.06,
+     -1.58
+    ]
+   }
+  },
+  "P4": {
+   "n": 15,
+   "correct_raw": 14,
+   "correct_star": 15,
+   "passed": true
+  }
+ }
+}

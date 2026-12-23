@@ -1,0 +1,11 @@
+NO LICENCE HAS BEEN CHOSEN YET.
+
+This is a pre-release audit snapshot (23 December 2026). Until the authors select and add a licence,
+all rights to the study-authored code and documentation are reserved by the authors.
+
+Third-party material is NOT covered by any licence in this repository:
+- CanVeg (D.D. Baldocchi and colleagues): no licence file upstream; no upstream or derived file is included.
+- FLUXNET products: CC BY 4.0 under their own terms; not included (see data/README.md).
+
+Action for the authors: choose a licence for the study-authored code (e.g. MIT or BSD-3-Clause) and for
+derived data (e.g. CC BY 4.0), confirm co-author agreement, and replace this file.

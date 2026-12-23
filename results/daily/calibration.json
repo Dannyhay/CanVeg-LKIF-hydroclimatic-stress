@@ -1,0 +1,14 @@
+{
+ "GF_Guy": {
+  "vcopt": 60.0,
+  "kball": 6.0
+ },
+ "FR_Pue": {
+  "vcopt": 45.0,
+  "kball": 6.0
+ },
+ "FI_Hyy": {
+  "vcopt": 80.0,
+  "kball": 6.0
+ }
+}

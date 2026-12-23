@@ -1,0 +1,9 @@
+name: canveg-lkif
+channels: [conda-forge]
+dependencies:
+  - python=3.13
+  - numpy=2.5.3
+  - scipy=1.18.1
+  - pandas=3.0.5
+  - matplotlib=3.11.2
+  - octave=8.4.0     # only for re-running the canopy model (path C)

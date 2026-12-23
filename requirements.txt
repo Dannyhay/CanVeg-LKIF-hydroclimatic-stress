@@ -1,0 +1,5 @@
+# Versions used for the audit recomputation (23 Dec 2026). Versions used in the original Nov-Dec 2026 runs were not recorded.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2

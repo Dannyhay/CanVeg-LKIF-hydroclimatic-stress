@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article and this archive."
+title: "CanVeg-LKIF-hydroclimatic-stress: code and data for evaluating information flow as a measure of forest responses to hydroclimatic stress"
+type: software
+version: "0.9.0-rc1 (pre-release audit snapshot, 2026-12-23)"
+date-released: "YYYY-MM-DD"   # [SET ON RELEASE]
+doi: "10.5281/zenodo.XXXXXXX"  # [ASSIGN ON DEPOSIT - placeholder, not a real DOI]
+license: "[TO BE CHOSEN BY THE AUTHORS]"
+authors:
+  - family-names: Siddique
+    given-names: Fareeha
+  - family-names: Aftab
+    given-names: Rukhshinda
+  - family-names: Hagan
+    given-names: Daniel F.T.
+    email: Daniel.Hagan@ugent.be
+    affiliation: "Hydro-Climate Extremes Lab (H-CEL), Ghent University"
+# Software authorship and contributions (including AI-generated code) must be confirmed by the authors;
+# see documentation/AI_Assistance_Record.md. Do not infer roles from this file.
+preferred-citation:
+  type: article
+  title: "Evaluating information flow as a measure of forest responses to hydroclimatic stress"
+  authors:
+    - family-names: Siddique
+      given-names: Fareeha
+    - family-names: Aftab
+      given-names: Rukhshinda
+    - family-names: Hagan
+      given-names: Daniel F.T.
+  journal: "Environmental Modelling & Software"
+  status: submitted
+references:
+  - type: software
+    title: "CanVeg"
+    authors: [{family-names: Baldocchi, given-names: Dennis D.}]
+    notes: "Upstream MATLAB code, archive SHA-256 e3ac16801028de3218be9a7f0f51949f1247a73024b48f7f8884cff7422e6665; no licence file"
