@@ -2,11 +2,10 @@
 
 This text has been checked against the audited files. It replaces the bracketed draft in `EMS_technical_DRAFT.pdf`.
 
-Only four items remain open, and each is marked **[▲ …]**:
+Only three items remain open, and each is marked **[▲ …]**:
 1. the Zenodo DOIs, which can be issued once the repository is public;
-2. the licence choice;
-3. the CanVeg permission wording;
-4. the reviewer-access mechanism.
+2. the CanVeg permission wording;
+3. the reviewer-access mechanism.
 
 The GitHub URL is the intended repository. Until it is created and made public, describe it to EMS as "accessible to reviewers on request through a private invitation", not as public.
 
@@ -53,7 +52,7 @@ The GitHub URL is the intended repository. Until it is created and made public, 
   - Repository: https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress. Archived release: [▲ Zenodo DOI 10.5281/zenodo.XXXXXXX].
   - The README and `documentation/` give installation, a master `Makefile`, a smoke test (under 1 minute), commands to recompute every reported statistic from the archived outputs, model rerun instructions, and a file-by-file provenance map with SHA-256 checksums.
   - Program size: about 13 MB, including derived data.
-  - Licence: [▲ MIT] for study code; [▲ CC BY 4.0] for derived data.
+  - Licence: MIT for study code; CC BY 4.0 for derived data, results and documentation.
   - The CanVeg source is not included because the upstream code carries no redistribution licence. The repository lists the upstream archive checksum and every modified file by checksum. [▲ Then either: "The modified CanVeg files are distributed with the developers' permission." or "Modified CanVeg files are available to reviewers through a private invitation, and will be released once the developers grant permission."]
 - **Input data.**
   - Sources: FLUXNET products (ONEFlux v1.3, release r1). They were downloaded through the FLUXNET Shuttle (version 0.3.8) on 29 August 2026 and are licensed CC BY 4.0. We used half-hourly or hourly meteorology, soil moisture and daytime-partitioned GPP (`GPP_DT_VUT_REF`).
@@ -97,7 +96,7 @@ The GitHub URL is the intended repository. Until it is created and made public, 
 | Programming language | MATLAB/Octave; Python |
 | Program size | ~13 MB (study software); 4.6 MB (CanVeg archive) |
 | Availability | https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress; [▲ Zenodo DOIs] |
-| Licence | [▲ MIT / CC BY 4.0]; CanVeg: no licence, used with [▲ permission] |
+| Licence | MIT (code); CC BY 4.0 (data and documentation); CanVeg: no licence, used with [▲ permission] |
 | Cost | Free |
 
 ### References to add

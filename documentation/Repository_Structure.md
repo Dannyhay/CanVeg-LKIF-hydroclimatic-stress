@@ -4,7 +4,7 @@ This describes `CanVeg-LKIF-hydroclimatic-stress/`. The mapping from every file 
 
 ```text
 CanVeg-LKIF-hydroclimatic-stress/
-├── README.md  CITATION.cff  LICENSE (placeholder)  CHANGELOG.md
+├── README.md  CITATION.cff  LICENSE (MIT, code)  LICENSE-DATA.md (CC BY 4.0, data and docs)  CHANGELOG.md
 ├── requirements.txt  environment.yml  Makefile
 ├── model/
 │   ├── README.md                  provenance, version facts, rebuild steps

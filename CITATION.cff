@@ -5,7 +5,9 @@ type: software
 version: "0.9.0-rc1 (pre-release audit snapshot, 2026-12-23)"
 date-released: "YYYY-MM-DD"   # [SET ON RELEASE]
 doi: "10.5281/zenodo.XXXXXXX"  # [ASSIGN ON DEPOSIT - placeholder, not a real DOI]
-license: "[TO BE CHOSEN BY THE AUTHORS]"
+license:
+  - MIT        # code
+  - CC-BY-4.0  # data, results and documentation (see LICENSE-DATA.md)
 authors:
   - family-names: Siddique
     given-names: Fareeha

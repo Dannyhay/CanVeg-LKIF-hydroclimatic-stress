@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased — 2026-12-24
+- Licences chosen: MIT for code (`LICENSE`), CC BY 4.0 for data, results and documentation (`LICENSE-DATA.md`); `CITATION.cff` and README updated.
+
 ## 0.9.0-rc1 — 2026-12-23 (audit snapshot; unreleased)
 Assembled from the original research directories during the EMS reproducibility audit. Originals untouched.
 
