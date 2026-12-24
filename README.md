@@ -30,7 +30,7 @@ See `documentation/Repository_Structure.md` for every directory, the order in wh
 
 ## Data
 
-The model inputs come from FLUXNET (ONEFlux v1.3, r1) products for the five sites. They were retrieved on 29 August 2026 with FLUXNET Shuttle 0.3.8 and are licensed under CC BY 4.0. Site citations and retrieval instructions are in `data/README.md`. Raw FLUXNET archives are not redistributed here.
+The model inputs come from FLUXNET (ONEFlux v1.3, r1) products for the five sites. They were retrieved on 29 August 2026 with FLUXNET Shuttle 0.3.8 and are licensed under CC BY 4.0. Site citations and retrieval instructions are in `data/README.md`. Raw FLUXNET archives are not redistributed here. The forcing series and all CanVeg simulation outputs are archived separately at https://doi.org/10.5281/zenodo.25584948 (see `data/LARGE_FILES.md`).
 
 ## Model code
 

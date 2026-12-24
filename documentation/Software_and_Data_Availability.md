@@ -2,10 +2,11 @@
 
 This text has been checked against the audited files. It replaces the bracketed draft in `EMS_technical_DRAFT.pdf`.
 
-Only three items remain open, and each is marked **[▲ …]**:
-1. the Zenodo DOIs, which can be issued once the repository is public;
-2. the CanVeg permission wording;
-3. the reviewer-access mechanism.
+Two items remain open (plus author confirmations), each marked **[▲ …]**:
+1. the CanVeg permission wording;
+2. the reviewer-access mechanism.
+
+The software DOI (10.5281/zenodo.25584681, release v1.0.1) and the dataset DOI (10.5281/zenodo.25584948, v1.0.0) are published.
 
 The GitHub URL is the intended repository. Until it is created and made public, describe it to EMS as "accessible to reviewers on request through a private invitation", not as public.
 
@@ -36,7 +37,7 @@ The GitHub URL is the intended repository. Until it is created and made public, 
     These are stored in the configuration of every output file.
   - Study-specific software: *CanVeg-LKIF-hydroclimatic-stress* v1.0.0. It contains the site and experiment drivers, the forcing and climatology-replacement programs, a multivariate Liang–Kleeman information-flow estimator with moving-block and whole-year bootstrap, the response-benchmark, persistence, multiscale and analytical-model programs, the figure scripts, and an independent verification suite.
   - Developers: Daniel F.T. Hagan, Fareeha Siddique and Rukhshinda Aftab [▲ confirm the developer list against CRediT]. The code was generated with AI assistance under the authors' direction (see the declaration of generative AI use).
-  - First released: [▲ date of v1.0.0 release, 2027].
+  - First released: 24 December 2026 (v1.0.0); current archived release v1.0.1.
 - **Study contact.** Daniel F.T. Hagan, Hydro-Climate Extremes Lab (H-CEL), Ghent University, Belgium; Daniel.Hagan@ugent.be.
 - **Computing requirements.**
   - Hardware: any 64-bit CPU computer (Linux, macOS or Windows). No GPU is needed.
@@ -49,7 +50,7 @@ The GitHub URL is the intended repository. Until it is created and made public, 
     - The daily diagnostics take seconds and all analyses from archived outputs take under one hour on a standard CPU.
   - All software is free of charge.
 - **Source code and documentation.**
-  - Repository: https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress. Archived release: [▲ Zenodo DOI 10.5281/zenodo.XXXXXXX].
+  - Repository: https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress. Archived release v1.0.1: https://doi.org/10.5281/zenodo.25584681 (Siddique et al., 2026a).
   - The README and `documentation/` give installation, a master `Makefile`, a smoke test (under 1 minute), commands to recompute every reported statistic from the archived outputs, model rerun instructions, and a file-by-file provenance map with SHA-256 checksums.
   - Program size: about 13 MB, including derived data.
   - Licence: MIT for study code; CC BY 4.0 for derived data, results and documentation.
@@ -67,11 +68,12 @@ The GitHub URL is the intended repository. Until it is created and made public, 
 
   - Access is open after accepting the CC BY 4.0 terms, through the FLUXNET Shuttle, AmeriFlux or the ICOS Carbon Portal.
   - `data/README.md` in the repository gives the file manifest with SHA-256 checksums, the variables extracted, the measured fraction of soil moisture by site and year, and the extraction and forcing-construction scripts that regenerate every model input from these products.
-- **Experiment files.** The data archive [▲ Zenodo DOI 10.5281/zenodo.YYYYYYY] contains:
+- **Experiment files.** The data archive (Siddique et al., 2026c; https://doi.org/10.5281/zenodo.25584948, CC BY 4.0) contains:
   - model forcing for all baseline, climatology-replacement and persistence trajectories, as CSV;
   - the run configurations;
-  - all 1,098 paired simulation outputs (594 production and 504 persistence runs), in Octave MAT v7 format;
-  - three gzipped tar archives, about 585 MB in total (unpacked: forcing about 0.2 GB, outputs about 0.6 GB).
+  - all 1,098 paired simulation outputs (594 production and 504 persistence runs) and the 68 calibration runs, in Octave MAT v7 format;
+  - a file manifest with SHA-256 checksums;
+  - four gzipped tar archives, 540 MB in total.
 
   The repository additionally contains:
   - analysis scripts;
@@ -90,12 +92,12 @@ The GitHub URL is the intended repository. Until it is created and made public, 
 | Name of software | CanVeg-LKIF-hydroclimatic-stress (study software); CanVeg (canopy model) |
 | Developers | D.F.T. Hagan, F. Siddique, R. Aftab [▲ confirm]; CanVeg: D.D. Baldocchi and colleagues |
 | Contact | Daniel.Hagan@ugent.be |
-| Year first available | [▲ 2027] (study software); 1998 (CanVeg) |
+| Year first available | 2026 (study software); 1998 (CanVeg) |
 | Hardware required | 64-bit CPU, 1 GB RAM |
 | Software required | GNU Octave ≥ 8.4 or MATLAB; Python ≥ 3.10 with NumPy, SciPy, pandas, Matplotlib |
 | Programming language | MATLAB/Octave; Python |
 | Program size | ~13 MB (study software); 4.6 MB (CanVeg archive) |
-| Availability | https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress; [▲ Zenodo DOIs] |
+| Availability | https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress; software doi:10.5281/zenodo.25584681; data doi:10.5281/zenodo.25584948 |
 | Licence | MIT (code); CC BY 4.0 (data and documentation); CanVeg: no licence, used with [▲ permission] |
 | Cost | Free |
 
@@ -106,3 +108,4 @@ The GitHub URL is the intended repository. Until it is created and made public, 
 - The five FLUXNET product citations, worded exactly as in `documentation/Dataset_Inventory.csv` (the `required_citation` column).
 - JapanFlux data paper (required for MY-LHP): Ueyama et al., *ESSD* 17 (2025), doi:10.5194/essd-17-3807-2025.
 - Acknowledgement text required by FLUXNET and AmeriFlux: see `data/README.md`.
+- Siddique, F., Aftab, R., Hagan, D.F.T. (2026c). CanVeg simulation outputs and environmental forcing for evaluating information flow as a measure of forest responses to hydroclimatic stress. Version 1.0.0 [dataset]. Zenodo. doi:10.5281/zenodo.25584948.

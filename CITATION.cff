@@ -4,14 +4,17 @@ title: "CanVeg-LKIF-hydroclimatic-stress: code and data for evaluating informati
 type: software
 version: "1.0.1"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25584681"
 repository-code: "https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress"
 abstract: "Study-specific code, configurations and derived data for evaluating Liang–Kleeman information flow against paired CanVeg simulations across five forests. The upstream CanVeg solver and large simulation archives are excluded. The MIT licence covers study code only. Data, results and documentation are licensed under CC BY 4.0."
 license: MIT
 authors:
   - family-names: Siddique
     given-names: Fareeha
+    affiliation: "School of Remote Sensing and Geomatics Engineering, Nanjing University of Information Science and Technology"
   - family-names: Aftab
     given-names: Rukhshinda
+    affiliation: "School of Remote Sensing and Geomatics Engineering, Nanjing University of Information Science and Technology"
   - family-names: Hagan
     given-names: Daniel F.T.
     email: Daniel.Hagan@ugent.be
@@ -23,3 +26,15 @@ references:
       - family-names: Baldocchi
         given-names: Dennis D.
     notes: "Upstream MATLAB code, archive SHA-256 e3ac16801028de3218be9a7f0f51949f1247a73024b48f7f8884cff7422e6665; no licence file"
+  - type: dataset
+    title: "CanVeg simulation outputs and environmental forcing for evaluating information flow as a measure of forest responses to hydroclimatic stress"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25584948"
+    license: CC-BY-4.0
+    authors:
+      - family-names: Siddique
+        given-names: Fareeha
+      - family-names: Aftab
+        given-names: Rukhshinda
+      - family-names: Hagan
+        given-names: Daniel F.T.
