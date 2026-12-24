@@ -4,7 +4,7 @@ Code, configuration, derived data and verification records for
 
 > Siddique, F., Aftab, R. (equal first authors) and Hagan, D.F.T. *Evaluating information flow as a measure of forest responses to hydroclimatic stress.* Submitted to Environmental Modelling & Software.
 
-**Status: release candidate, not yet published.** This snapshot was assembled during a reproducibility audit on 23 December 2026. Code is MIT-licensed (`LICENSE`); data, results and documentation are CC BY 4.0 (`LICENSE-DATA.md`). It has no DOI or public URL yet. The open decisions are listed in `documentation/Missing_Files_and_Issues.md`.
+**Version 1.0.0** — Study code is MIT-licensed (`LICENSE`). Data, results and documentation are CC BY 4.0 (`LICENSE-DATA.md`). See `documentation/Missing_Files_and_Issues.md` for the audit record and `model/README.md` for model access requirements.
 
 ## What the study does
 
