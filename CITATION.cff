@@ -5,10 +5,8 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-24"
 repository-code: "https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress"
-abstract: "Study-specific code, configurations and derived data for evaluating Liang–Kleeman information flow against paired CanVeg simulations across five forests. The upstream CanVeg solver and large simulation archives are excluded."
-license:
-  - MIT
-  - CC-BY-4.0
+abstract: "Study-specific code, configurations and derived data for evaluating Liang–Kleeman information flow against paired CanVeg simulations across five forests. The upstream CanVeg solver and large simulation archives are excluded. The MIT licence covers study code only. Data, results and documentation are licensed under CC BY 4.0."
+license: MIT
 authors:
   - family-names: Siddique
     given-names: Fareeha
