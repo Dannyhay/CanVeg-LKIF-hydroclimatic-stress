@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software release and the associated study when using these materials."
 title: "CanVeg-LKIF-hydroclimatic-stress: code and data for evaluating information flow as a measure of forest responses to hydroclimatic stress"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-24"
 repository-code: "https://github.com/Dannyhay/CanVeg-LKIF-hydroclimatic-stress"
 abstract: "Study-specific code, configurations and derived data for evaluating Liang–Kleeman information flow against paired CanVeg simulations across five forests. The upstream CanVeg solver and large simulation archives are excluded. The MIT licence covers study code only. Data, results and documentation are licensed under CC BY 4.0."
